@@ -210,6 +210,61 @@
     .peg{width:36px;height:36px;font-size:12px;}
     .panel{padding:16px;}
   }
+
+  /* ===== Chord Whisperer ===== */
+  #tab-whisper.drop{outline:2px dashed var(--brass);outline-offset:-8px;}
+  .cw-top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:4px 0 10px;}
+  .cw-meter{flex:1;min-width:150px;height:44px;border-radius:12px;background:var(--panel-2);border:1.5px solid var(--line);display:flex;align-items:center;gap:3px;padding:0 10px;overflow:hidden;}
+  .cw-meter i{flex:1;border-radius:2px;background:var(--brass-dim);min-width:2px;transition:height .06s;}
+  .cw-time{font-family:'IBM Plex Mono';font-size:15px;color:var(--brass);min-width:54px;}
+  label.play-btn.disabled,.play-btn:disabled{opacity:.45;pointer-events:none;}
+  .cw-status{font-size:13px;color:var(--muted);margin:2px 0 8px;min-height:19px;line-height:1.5;}
+  .cw-status.err{color:var(--alert);}
+  .cw-progress{height:8px;border-radius:99px;background:var(--panel-2);border:1px solid var(--line);overflow:hidden;margin:0 0 12px;}
+  .cw-progress i{display:block;height:100%;width:0;background:var(--brass);transition:width .25s;}
+  .cw-wave{height:76px;border-radius:14px;background:var(--panel-2);border:1.5px solid var(--line);position:relative;display:flex;align-items:center;gap:1.5px;padding:0 10px;overflow:hidden;margin:6px 0;cursor:pointer;}
+  .cw-wave i{flex:1;border-radius:2px;background:#C9D2C2;min-width:1px;}
+  .cw-wave i.p{background:var(--brass);}
+  .cw-wave .head{position:absolute;top:0;bottom:0;width:2px;background:var(--maroon);pointer-events:none;}
+  .cw-playrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:8px 0 0;}
+  .cw-now{font-family:'Space Grotesk';font-size:15px;color:var(--muted);}
+  .cw-now b{font-size:26px;color:var(--ink);margin-right:6px;}
+  .cw-summary{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 6px;}
+  .cw-stat{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;}
+  .cw-stat b{display:block;font-family:'Space Grotesk';font-size:18px;color:var(--ink);}
+  .cw-stat span{font-family:'IBM Plex Mono';font-size:10px;letter-spacing:.1em;color:var(--muted);}
+  .lvl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 18px;}
+  .lvl button{text-align:left;font-family:'IBM Plex Sans';background:var(--panel-2);border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;color:var(--ink);}
+  .lvl button b{display:block;font-family:'Space Grotesk';font-size:16px;margin-bottom:2px;}
+  .lvl button small{display:block;color:var(--muted);font-size:11.5px;line-height:1.4;}
+  .lvl button .ex{font-family:'IBM Plex Mono';font-size:11px;margin-top:6px;display:block;}
+  .lvl button.on{color:#fff;}
+  .lvl .l1.on{background:var(--saffron);border-color:var(--saffron);}
+  .lvl .l2.on{background:var(--teal);border-color:var(--teal);}
+  .lvl .l3.on{background:var(--maroon);border-color:var(--maroon);}
+  .lvl button.on small{color:#fff;}
+  .chart{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);border:1.5px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--panel);}
+  .bar{padding:16px 10px 10px;border-right:1.5px solid var(--line);border-bottom:1.5px solid var(--line);min-height:68px;display:flex;gap:14px;align-items:center;position:relative;cursor:pointer;flex-wrap:wrap;}
+  .bar:hover{background:var(--panel-2);}
+  .bar .n{position:absolute;top:3px;left:6px;font-family:'IBM Plex Mono';font-size:9px;color:var(--muted);}
+  .bar .c{font-family:'Space Grotesk';font-weight:700;font-size:20px;color:var(--ink);}
+  .bar .c.sm{font-size:15px;}
+  .bar .c.lo{opacity:.4;font-weight:600;}
+  .bar.sel{box-shadow:inset 0 0 0 2px var(--maroon);}
+  .bar.now{background:#FDECE6;box-shadow:inset 0 0 0 2px var(--brass);}
+  .cw-editor{margin-top:14px;padding:14px 16px;border:1.5px solid var(--maroon);border-radius:14px;background:#F6F2FC;}
+  .cw-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center;}
+  .cw-step{display:inline-flex;align-items:center;gap:4px;border:1.5px solid var(--brass);border-radius:999px;padding:3px 4px;color:var(--brass);font-family:'IBM Plex Sans';font-weight:600;font-size:13px;}
+  .cw-step b{min-width:46px;text-align:center;color:var(--ink);font-weight:600;}
+  .cw-step button{width:28px;height:28px;border-radius:50%;border:none;background:var(--panel-2);color:var(--brass);font-size:16px;cursor:pointer;line-height:1;}
+  .cw-capo-note{font-size:12.5px;color:var(--muted);margin:8px 0 0;min-height:1px;}
+  .dia{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;}
+  .dia .d{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:8px 10px 4px;text-align:center;font-family:'Space Grotesk';font-weight:600;font-size:14px;}
+  .dia svg{display:block;margin:4px auto 0;width:72px;height:auto;}
+  details.cw-adv{margin-top:16px;font-size:13px;color:var(--muted);}
+  details.cw-adv summary{cursor:pointer;font-weight:600;color:var(--ink);}
+  .cw-fine{font-size:12px;color:var(--muted);line-height:1.6;margin:14px 0 0;max-width:74ch;}
+  @media(max-width:560px){.lvl{grid-template-columns:1fr;}.chart{grid-template-columns:repeat(2,1fr);}.cw-top .cw-meter{order:5;flex-basis:100%;}}
 </style>
 </head>
 <body>
@@ -266,7 +321,7 @@
   <header>
     <p class="eyebrow">FRETBOARD · SVARA · TAAL</p>
     <h1>Fret Compass</h1>
-    <p class="sub">Find chord shapes and their number formula, hear them played, explore inversions and alternate voicings, cross over into Hindustani thaats and specific ragas, and keep time with a Western or Hindustani rhythm engine.</p>
+    <p class="sub">Find chord shapes and their number formula, hear them played, explore inversions and alternate voicings, cross over into Hindustani thaats and specific ragas, keep time with a Western or Hindustani rhythm engine, and let the Chord Whisperer listen to a song and write out its chords.</p>
   </header>
 
   <div class="tabs">
@@ -275,11 +330,63 @@
     <button class="tab-btn" data-tab="ragas">Ragas</button>
     <button class="tab-btn" data-tab="rhythm">Rhythm</button>
     <button class="tab-btn" data-tab="tuner">Tuner</button>
+    <button class="tab-btn" data-tab="whisper">Chord Whisperer</button>
   </div>
 
   <div class="panel" style="margin-bottom:16px;" id="rootPanel">
     <p class="field-label">ROOT NOTE / SA</p>
     <div class="peg-row" id="rootPegs"></div>
+  </div>
+
+  <!-- CHORD WHISPERER TAB -->
+  <div id="tab-whisper" class="panel hidden">
+    <p class="field-label">CHORD WHISPERER</p>
+    <p class="section-note">Play a song to it, or load an audio file. It listens, works out the key and tempo, and writes you a chord chart. Everything is analysed on this device and the audio is never uploaded.</p>
+    <div class="cw-top">
+      <button class="play-btn" id="cwRecBtn">&#9679; Record</button>
+      <div class="cw-meter" id="cwMeter"></div>
+      <span class="cw-time" id="cwTime">00:00</span>
+      <label class="play-btn ghost" id="cwUploadLabel" style="cursor:pointer;">&#8679; Upload audio<input type="file" id="cwFile" accept="audio/*,video/*" hidden></label>
+    </div>
+    <p class="cw-status" id="cwStatus" aria-live="polite"></p>
+    <div class="cw-progress hidden" id="cwProg"><i id="cwProgBar"></i></div>
+
+    <div id="cwResult" class="hidden">
+      <div class="cw-wave" id="cwWave" title="Tap to jump"></div>
+      <div class="cw-playrow"><button class="play-btn" id="cwPlay">&#9658; Play along</button><span class="cw-now" id="cwNow"></span></div>
+      <div class="cw-summary" id="cwSummary"></div>
+
+      <p class="field-label" style="margin-top:18px;">HOW FANCY SHOULD IT GET?</p>
+      <div class="lvl" id="cwLevels">
+        <button class="l1 on" data-l="1"><b>&#128293; Campfire</b><small>Plain major and minor chords. Strum along in minutes.</small><span class="ex">G &middot; Em &middot; C &middot; D</span></button>
+        <button class="l2" data-l="2"><b>&#127927; Jazz Hands</b><small>Adds 7ths, sus and add9 for a richer sound.</small><span class="ex">Gmaj7 &middot; Em7 &middot; Cadd9 &middot; D7sus4</span></button>
+        <button class="l3" data-l="3"><b>&#129497; Wizardry</b><small>Extensions, alterations and slash chords. Least certain.</small><span class="ex">G6/9 &middot; Em9 &middot; Cmaj9 &middot; D13/F&#9839;</span></button>
+      </div>
+
+      <div class="chart" id="cwChart"></div>
+      <div class="cw-editor hidden" id="cwEditor"></div>
+
+      <p class="field-label" id="cwDiagHead" style="margin-top:20px;">SHAPES</p>
+      <div class="dia" id="cwDiagrams"></div>
+
+      <div class="cw-actions">
+        <span class="cw-step"><button id="cwTrDn" aria-label="Transpose down">&minus;</button><b>Key <span id="cwTranspose">0</span></b><button id="cwTrUp" aria-label="Transpose up">+</button></span>
+        <span class="cw-step"><button id="cwCapoDn" aria-label="Capo down">&minus;</button><b>Capo <span id="cwCapo">0</span></b><button id="cwCapoUp" aria-label="Capo up">+</button></span>
+        <button class="play-btn ghost" id="cwCopy">Copy chart</button>
+        <button class="play-btn ghost" id="cwDownload">Download .txt</button>
+      </div>
+      <p class="cw-capo-note" id="cwCapoNote"></p>
+
+      <details class="cw-adv">
+        <summary>Chart not lining up with the song?</summary>
+        <p class="section-note" style="margin-top:8px;">Bar lines are a best guess. Fix them here and the chords stay put.</p>
+        <div class="pill-row" id="cwBpb"><span class="field-label" style="margin:0 6px 0 0;align-self:center;">BEATS PER BAR</span>
+          <button class="pill" data-n="3">3</button><button class="pill" data-n="4">4</button><button class="pill" data-n="6">6</button></div>
+        <div class="pill-row"><span class="field-label" style="margin:0 6px 0 0;align-self:center;">BAR LINES START</span>
+          <button class="pill" id="cwShiftL">&larr; 1 beat earlier</button><button class="pill" id="cwShiftR">1 beat later &rarr;</button></div>
+      </details>
+      <p class="cw-fine">Chords are estimated from the sound, so treat them as a very good first draft. Simple songs with a clear guitar or piano come out best. Tap any bar to correct it. Wizardry is the most adventurous and the most likely to guess wrong.</p>
+    </div>
   </div>
 
   <!-- CHORD TAB -->
@@ -597,9 +704,10 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
   btn.addEventListener('click', ()=>{
     document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
     btn.classList.add('active');
-    ['chord','modes','ragas','rhythm','tuner'].forEach(t=>{
+    ['chord','modes','ragas','rhythm','tuner','whisper'].forEach(t=>{
       document.getElementById('tab-'+t).classList.toggle('hidden', btn.dataset.tab!==t);
     });
+    document.getElementById('rootPanel').classList.toggle('hidden', btn.dataset.tab==='whisper');
   });
 });
 
@@ -1138,5 +1246,8 @@ renderRaga();
 <script>
 if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}
 </script>
+<script src="whisperer.js"></script>
+<script src="chord-shapes.js"></script>
+<script src="whisperer-ui.js"></script>
 </body>
 </html>

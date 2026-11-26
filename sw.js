@@ -1,6 +1,6 @@
 // Bump VERSION whenever you change any file, so installed apps pick up the update.
-const VERSION = 'fret-compass-v1';
-const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css',
+const VERSION = 'fret-compass-v2';
+const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css', 'whisperer.js', 'chord-shapes.js', 'whisperer-ui.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
